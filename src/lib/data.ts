@@ -4,6 +4,7 @@ export const users: User[] = [
   { id: 1, nickname: 'AdminUser', email: 'admin@example.com', role: 'admin', avatarUrl: 'https://i.pravatar.cc/150?u=admin' },
   { id: 2, nickname: 'ModUser', email: 'moderator@example.com', role: 'moderator', avatarUrl: 'https://i.pravatar.cc/150?u=moderator' },
   { id: 3, nickname: 'RegularUser', email: 'user@example.com', role: 'user', avatarUrl: 'https://i.pravatar.cc/150?u=user' },
+  { id: 4, nickname: 'Lada Kovshun', email: 'lada@example.com', role: 'user', avatarUrl: 'https://i.pravatar.cc/150?u=lada' },
 ];
 
 export const articles: Article[] = [

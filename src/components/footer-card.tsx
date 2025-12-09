@@ -9,10 +9,10 @@ export default function FooterCard() {
       </CardHeader>
       <CardContent className="text-sm text-muted-foreground space-y-2">
         <div>
-          <span className="font-semibold text-foreground">Full Name:</span> John Doe
+          <span className="font-semibold text-foreground">Full Name:</span> Lada Kovshun
         </div>
         <div>
-          <span className="font-semibold text-foreground">Group Number:</span> CS-42
+          <span className="font-semibold text-foreground">Group Number:</span> 408
         </div>
         <Separator />
         <div>
