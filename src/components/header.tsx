@@ -38,32 +38,12 @@ function UserNav() {
 
   if (user.role === 'guest') {
     return (
-      <DropdownMenu>
-        <DropdownMenuTrigger asChild>
-          <Button variant="ghost">
-            <LogIn className="mr-2" />
-            Login As
-          </Button>
-        </DropdownMenuTrigger>
-        <DropdownMenuContent className="w-56" align="end">
-          <DropdownMenuLabel>Simulate Login</DropdownMenuLabel>
-          <DropdownMenuSeparator />
-          <DropdownMenuGroup>
-            <DropdownMenuItem onSelect={() => login('user')}>
-              <UserIcon className="mr-2 h-4 w-4" />
-              <span>User</span>
-            </DropdownMenuItem>
-            <DropdownMenuItem onSelect={() => login('moderator')}>
-              <Users className="mr-2 h-4 w-4" />
-              <span>Moderator</span>
-            </DropdownMenuItem>
-            <DropdownMenuItem onSelect={() => login('admin')}>
-              <UserIcon className="mr-2 h-4 w-4" />
-              <span>Admin</span>
-            </DropdownMenuItem>
-          </DropdownMenuGroup>
-        </DropdownMenuContent>
-      </DropdownMenu>
+      <Button asChild variant="ghost">
+        <Link href="/auth">
+          <LogIn className="mr-2" />
+          Login
+        </Link>
+      </Button>
     );
   }
 
