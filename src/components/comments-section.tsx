@@ -13,6 +13,7 @@ import {
   DropdownMenuContent,
   DropdownMenuItem,
   DropdownMenuTrigger,
+  DropdownMenuSeparator,
 } from '@/components/ui/dropdown-menu';
 import { Badge } from '@/components/ui/badge';
 import { useToast } from '@/hooks/use-toast';
@@ -70,17 +71,27 @@ function CommentItem({
                   )}
                   {canModify && (
                     <>
-                      <DropdownMenuItem onSelect={() => onDelete(comment.id)}>
-                        <Trash className="mr-2 h-4 w-4" />
-                        Delete
+                      <DropdownMenuItem onSelect={() => onUpdate(comment.id, 'published')}>
+                        <Shield className="mr-2 h-4 w-4" />
+                        Approve
                       </DropdownMenuItem>
-                      <DropdownMenuItem onSelect={() => onUpdate(comment.id, 'spam')}>
+                       <DropdownMenuItem onSelect={() => onUpdate(comment.id, 'spam')}>
                         <Flag className="mr-2 h-4 w-4" />
                         Mark as Spam
                       </DropdownMenuItem>
-                       <DropdownMenuItem onSelect={() => onUpdate(comment.id, 'published')}>
-                        <Shield className="mr-2 h-4 w-4" />
-                        Approve
+                       <DropdownMenuSeparator />
+                      <DropdownMenuItem className="text-red-600" onSelect={() => onDelete(comment.id)}>
+                        <Trash className="mr-2 h-4 w-4" />
+                        Delete
+                      </DropdownMenuItem>
+                    </>
+                  )}
+                   {(isOwner && !canModify) && (
+                    <>
+                      <DropdownMenuSeparator />
+                      <DropdownMenuItem className="text-red-600" onSelect={() => onDelete(comment.id)}>
+                        <Trash className="mr-2 h-4 w-4" />
+                        Delete
                       </DropdownMenuItem>
                     </>
                   )}
